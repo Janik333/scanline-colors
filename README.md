@@ -2,13 +2,13 @@
 
 A GB Studio (4.3+) engine plugin for Game Boy Color that changes palette colors part-way down the screen: smooth vertical gradients or hard color changes at any scanline.
 
-<img src="screenshots/before.png" width="360"/><img src="screenshots/after.png" width="360"/>
+<img src="Scanline%20Colors/screenshots/before.png" width="360"/><img src="Scanline%20Colors/screenshots/after.png" width="360"/>
 
 ## How to use
 
 - Copy the `Scanline Colors` folder into your projects `plugins` folder
 - Use the Event `Set Scanline Color` to ... set up... the scanline color
-- Use the Event `Ēnable Scanline Colors` to enable what you just set up
+- Use the Event `Enable Scanline Colors` to enable what you just set up
 
 ## Events
 
